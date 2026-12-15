@@ -30,3 +30,33 @@ button:not(:disabled) { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+.header-contact-desktop { display: none; }
+.header-menu-trigger { display: inline-flex; }
+.header-drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  width: min(22rem, 92vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  padding: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: #101821;
+  color: #f4f7fa;
+  border: 0;
+  border-left: 1px solid #ffffff26;
+  box-shadow: -16px 0 60px #0009;
+}
+.header-drawer[open] { animation: header-drawer-enter .28s ease-out both; }
+.header-drawer::backdrop { background: #0009; backdrop-filter: blur(3px); }
+@keyframes header-drawer-enter { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@media (min-width: 1024px) {
+  .header-menu-trigger { display: none; }
+  .header-contact-desktop { display: inline-flex; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .header-drawer[open] { animation: none; }
+}
