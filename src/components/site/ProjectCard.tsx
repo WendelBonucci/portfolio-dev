@@ -4,7 +4,7 @@ import { basePath, type Locale } from "@/data/profile";
 import type { Project } from "@/data/projects";
 
 export function ProjectVisual({ project, large = false }: { project: Project; large?: boolean }) {
-  return <div className={"relative overflow-hidden bg-surface-raised " + (large ? "aspect-[16/9] rounded-xl" : "aspect-[16/9]")}>
+  return <div className={"project-visual relative overflow-hidden bg-surface-raised " + (large ? "aspect-[16/9] rounded-xl" : "aspect-[16/9]")}>
     {project.image ? <Image src={project.image} alt={project.name} fill sizes={large ? "(max-width: 768px) 100vw, 960px" : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 380px"} className="object-cover object-top" /> :
       <div className="flex h-full flex-col justify-center gap-4 p-6 text-white sm:p-9">
         <div className="w-fit rounded-md bg-accent/10 px-3 py-1 text-xs font-bold text-accent">WEB + AI</div>
@@ -14,9 +14,9 @@ export function ProjectVisual({ project, large = false }: { project: Project; la
   </div>;
 }
 
-export default function ProjectCard({ project, locale }: { project: Project; locale: Locale }) {
+export default function ProjectCard({ project, locale, delay = 0 }: { project: Project; locale: Locale; delay?: number }) {
   const pt = locale === "pt";
-  return <article className="panel flex h-full flex-col overflow-hidden transition-colors hover:bg-surface-raised">
+  return <article data-reveal="up" data-reveal-delay={delay} className="panel motion-card flex h-full flex-col overflow-hidden">
     <ProjectVisual project={project} />
     <div className="flex flex-1 flex-col p-5 sm:p-6">
       <p className="text-xs font-medium text-accent">{project.category[locale]}</p>
