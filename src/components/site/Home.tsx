@@ -3,11 +3,13 @@ import Link from "next/link";
 import { basePath, localized, profile, type Locale } from "@/data/profile";
 import { projects } from "@/data/projects";
 import ProjectCard from "./ProjectCard";
+import LoadingScreen from "./LoadingScreen";
 
 export default function Home({ locale }: { locale: Locale }) {
   const t = localized[locale], pt = locale === "pt", base = basePath(locale);
   const featured = projects.filter((p) => p.featured), others = projects.filter((p) => !p.featured);
   return <main id="main-content">
+    <LoadingScreen locale={locale} />
     <section className="hero-ambient relative overflow-hidden">
       <div className="container-site grid items-center gap-12 py-16 md:grid-cols-[1.25fr_.75fr] md:py-24 lg:py-28">
         <div>
