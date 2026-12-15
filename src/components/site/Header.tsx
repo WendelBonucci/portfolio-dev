@@ -54,7 +54,7 @@ export default function Header({ locale }: { locale: Locale }) {
           {links.map((link) => <Link key={link.href} href={link.href} className="text-sm text-muted hover:text-accent">{link.label}</Link>)}
         </nav>
         <div className="flex items-center gap-2">
-          <Link href={translated} hrefLang={pt ? "en" : "pt-BR"} className="btn btn-secondary !min-h-10 !px-3" aria-label={pt ? "Switch to English" : "Mudar para português"}>{pt ? "EN" : "PT"}</Link>
+          <Link href={translated} hrefLang={pt ? "en" : "pt-BR"} className="btn btn-secondary header-language-desktop !min-h-10 !px-3" aria-label={pt ? "Switch to English" : "Mudar para português"}>{pt ? "EN" : "PT"}</Link>
           <Link href={base + "/contact"} className="btn btn-primary header-contact-desktop !min-h-10">{t.contact}</Link>
           <button type="button" aria-expanded={open} aria-haspopup="dialog" aria-controls="mobile-nav" aria-label={pt ? "Abrir menu de navegação" : "Open navigation menu"} onClick={openMenu} className="btn btn-secondary header-menu-trigger !min-h-10 !px-3">
             <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>

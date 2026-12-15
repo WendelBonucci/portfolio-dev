@@ -31,7 +31,7 @@ button:not(:disabled) { cursor: pointer; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
 
-.header-contact-desktop { display: none; }
+.header-contact-desktop, .header-language-desktop { display: none; }
 .header-menu-trigger { display: inline-flex; }
 .header-drawer {
   position: fixed;
@@ -55,7 +55,7 @@ button:not(:disabled) { cursor: pointer; }
 @keyframes header-drawer-enter { from { transform: translateX(100%); } to { transform: translateX(0); } }
 @media (min-width: 1024px) {
   .header-menu-trigger { display: none; }
-  .header-contact-desktop { display: inline-flex; }
+  .header-contact-desktop, .header-language-desktop { display: inline-flex; }
 }
 @media (prefers-reduced-motion: reduce) {
   .header-drawer[open] { animation: none; }
