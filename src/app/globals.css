@@ -1,38 +1,34 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-background: #110d0a;
-  --color-surface: #17120f;
-  --color-accent: #d5a15d;
-  --color-muted: #b9a895;
-  --color-white: #f3eee8;
-  --color-olive: #2a3323;
-  --color-olive-deep: #1b2117;
-  --color-olive-light: #a3b08d;
-  --color-copper: #975a30;
-  --color-surface-raised: #211811;
+  --color-background: #0f0f0f;
+  --color-surface: #191919;
+  --color-surface-raised: #202020;
+  --color-accent: #00baff;
+  --color-muted: #ababab;
+  --color-white: #f5f5f5;
   --font-sans: Arial, Helvetica, sans-serif;
 }
 
 :root { color-scheme: dark; }
 html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
-body { margin: 0; background: #110d0a; color: #f3eee8; font-family: Arial, Helvetica, sans-serif; }
-::selection { background: #d5a15d; color: #110d0a; }
-:focus-visible { outline: 2px solid #d5a15d; outline-offset: 4px; }
+body { margin: 0; background: #0f0f0f; color: #f5f5f5; font-family: Arial, Helvetica, sans-serif; }
+::selection { background: #00baff; color: #0f0f0f; }
+:focus-visible { outline: 2px solid #00baff; outline-offset: 4px; }
 button:not(:disabled) { cursor: pointer; }
 .container-site { width: min(100% - 2rem, 72rem); margin-inline: auto; }
 .section-space { padding-block: clamp(4rem, 8vw, 7rem); }
-.eyebrow { color: #d5a15d; font-size: .75rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+.eyebrow { color: #00baff; font-size: .75rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
 .section-title { font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.1; font-weight: 700; letter-spacing: -.045em; }
-.panel { border: 1px solid #d1b69024; background: #17120f; border-radius: 1.25rem; }
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 46px; padding: .8rem 1.2rem; border-radius: .7rem; font-weight: 700; font-size: .9rem; transition: background .2s, border-color .2s, transform .2s; }
-.btn-primary { background: #d5a15d; color: #110d0a; border: 1px solid #d5a15d; }
-.btn-primary:hover { background: #e6b77b; }
-.btn-secondary { color: #f3eee8; border: 1px solid #d1b69045; }
-.btn-secondary:hover { border-color: #d5a15d; background: #d5a15d0d; }
-.hero-grid { background-image: radial-gradient(ellipse at 80% 20%, #2a33235e, transparent 52%), radial-gradient(ellipse at 10% 75%, #975a3019, transparent 50%), linear-gradient(#d5a15d09 1px, transparent 1px), linear-gradient(90deg, #d5a15d09 1px, transparent 1px); background-size: auto, auto, 48px 48px, 48px 48px; }
-.field { display: block; width: 100%; border: 1px solid #d1b69045; border-radius: .65rem; padding: .85rem 1rem; background: #110d0a; color: #f3eee8; font-size: 1rem; }
-.field::placeholder { color: #a18e7c; }
+.panel { background: #191919; border-radius: 1rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 46px; padding: .8rem 1.2rem; border-radius: .7rem; font-weight: 700; font-size: .9rem; transition: background .2s, color .2s, box-shadow .2s, transform .2s; }
+.btn-primary { background: #00baff; color: #0f0f0f; }
+.btn-primary:hover { background: #49ceff; box-shadow: 0 4px 24px #00baff26; }
+.btn-secondary { color: #f5f5f5; background: #242424; }
+.btn-secondary:hover { color: #00baff; background: #2d2d2d; }
+.hero-ambient { background: #0f0f0f; }
+.field { display: block; width: 100%; border: 1px solid #505050; border-radius: .65rem; padding: .85rem 1rem; background: #0f0f0f; color: #f5f5f5; font-size: 1rem; }
+.field::placeholder { color: #999999; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
@@ -50,10 +46,9 @@ button:not(:disabled) { cursor: pointer; }
   padding: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
-  background: #17120f;
-  color: #f3eee8;
+  background: #191919;
+  color: #f5f5f5;
   border: 0;
-  border-left: 1px solid #d1b69032;
   box-shadow: -16px 0 60px #0009;
 }
 .header-drawer[open] { animation: header-drawer-enter .28s ease-out both; }

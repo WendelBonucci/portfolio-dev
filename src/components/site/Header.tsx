@@ -44,10 +44,10 @@ export default function Header({ locale }: { locale: Locale }) {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-background/95 backdrop-blur-md">
+    <header className="sticky top-0 z-50 bg-background/95 backdrop-blur-md">
       <div className="container-site flex min-h-18 items-center justify-between gap-4">
         <Link href={home} onClick={closeMenu} aria-label="Wendell Bonucci — home" className="flex items-center gap-3 font-bold">
-          <span aria-hidden="true" className="grid size-10 place-items-center rounded-lg border border-accent/40 bg-olive-deep text-accent tracking-tight">WB.</span>
+          <span aria-hidden="true" className="grid size-10 place-items-center rounded-lg bg-accent/10 text-accent tracking-tight">WB.</span>
           <span className="hidden sm:inline">Wendell Bonucci</span>
         </Link>
         <nav aria-label={pt ? "Navegação principal" : "Main navigation"} className="hidden items-center gap-6 lg:flex">
@@ -63,16 +63,16 @@ export default function Header({ locale }: { locale: Locale }) {
       </div>
       <dialog ref={drawer} id="mobile-nav" aria-labelledby="mobile-nav-title" className="header-drawer" onClose={() => setOpen(false)} onClick={(event) => { if (event.target === event.currentTarget) { const rect = event.currentTarget.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) closeMenu(); } }}>
         <div className="flex min-h-full flex-col gap-6 p-6">
-          <div className="flex items-center justify-between gap-4 border-b border-white/10 pb-5">
+          <div className="flex items-center justify-between gap-4 pb-5">
             <span id="mobile-nav-title" className="eyebrow">{pt ? "Navegação" : "Navigation"}</span>
             <button type="button" onClick={closeMenu} aria-label={pt ? "Fechar menu" : "Close menu"} className="btn btn-secondary !min-h-10 !px-3">
               <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
             </button>
           </div>
           <nav aria-label={pt ? "Menu móvel" : "Mobile navigation"} className="grid gap-2">
-            {links.map((link) => <Link onClick={closeMenu} key={link.href} href={link.href} className="rounded-lg border border-transparent px-4 py-3 text-muted transition-colors hover:border-accent/20 hover:bg-accent/5 hover:text-accent">{link.label}</Link>)}
+            {links.map((link) => <Link onClick={closeMenu} key={link.href} href={link.href} className="rounded-lg px-4 py-3 text-muted transition-colors hover:bg-accent/10 hover:text-accent">{link.label}</Link>)}
           </nav>
-          <div className="mt-auto grid gap-3 border-t border-white/10 pt-6">
+          <div className="mt-auto grid gap-3 pt-6">
             <Link onClick={closeMenu} href={base + "/contact"} className="btn btn-primary">{t.contact}</Link>
             <Link onClick={closeMenu} href={translated} hrefLang={pt ? "en" : "pt-BR"} className="btn btn-secondary">{pt ? "English (EN)" : "Português (PT)"}</Link>
           </div>

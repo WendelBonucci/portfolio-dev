@@ -11,7 +11,7 @@ export default function Shell({ children, locale }: { children: ReactNode; local
       <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] btn btn-primary">{t.skip}</a>
       <Header locale={locale} />
       <div className="flex-1">{children}</div>
-      <footer className="border-t border-white/10 py-10">
+      <footer className="bg-[#141414] py-10">
         <div className="container-site flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between">
           <div><Link href={home} className="font-bold text-xl">WB<span className="text-accent">.</span> Wendell Bonucci</Link><p className="mt-2 text-sm text-muted">{t.role}</p></div>
           <div className="flex flex-wrap gap-x-5 gap-y-3 text-sm text-muted">
@@ -21,7 +21,7 @@ export default function Shell({ children, locale }: { children: ReactNode; local
             <Link href={base + "/privacy"} className="hover:text-accent">{pt ? "Privacidade" : "Privacy"}</Link>
           </div>
         </div>
-        <div className="container-site mt-8 border-t border-white/10 pt-5 text-xs text-muted">© Wendell Bonucci · {pt ? "Design e desenvolvimento próprios." : "Designed and developed by Wendell."}</div>
+        <div className="container-site mt-8 pt-5 text-xs text-muted">© Wendell Bonucci · {pt ? "Design e desenvolvimento próprios." : "Designed and developed by Wendell."}</div>
       </footer>
     </body>
   </html>;
