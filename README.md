@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Wendell Bonucci · Portfólio
 
-## Getting Started
+Portfólio profissional bilíngue com projetos, experiência, competências e contato.
 
-First, run the development server:
+## Stack
+
+Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, Zod, EmailJS e Biome.
+
+## Desenvolvimento
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run lint
+npx tsc --noEmit
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Organização
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- src/data: dados profissionais e projetos (PT/EN).
+- src/components/site: componentes compartilhados e páginas.
+- src/app: rotas, metadados, sitemap, robots e API de contato.
+- src/lib: validação e metadados.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Contato
 
-## Learn More
+O modo existente usa NEXT_PUBLIC_EMAILJS_SERVICE_ID, NEXT_PUBLIC_EMAILJS_TEMPLATE_ID e NEXT_PUBLIC_EMAILJS_PUBLIC_KEY. Restrinja os domínios permitidos e configure proteção antiabuso no painel do EmailJS.
 
-To learn more about Next.js, take a look at the following resources:
+Modo servidor opcional: configure CONTACT_SERVER_MODE=true e EMAILJS_PRIVATE_KEY no ambiente do servidor, com acesso REST habilitado no EmailJS. EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID e EMAILJS_PUBLIC_KEY podem substituir as variáveis públicas. O modo servidor valida os dados, limita requisições por instância e não retorna credenciais ao navegador. O limite em memória não é distribuído; para produção com tráfego elevado, adote rate limiting persistente e CAPTCHA validado no servidor. O modo servidor exige novo build após alteração de ambiente. Nunca publique chaves privadas.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Manutenção
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Atualize src/data/profile.ts e src/data/projects.ts, revise o currículo PDF em public/file, confirme os links externos e execute os comandos de verificação antes de publicar. A política de privacidade deve refletir a operação real do formulário e serviços utilizados. A URL canônica está em src/data/profile.ts.
