@@ -47,7 +47,7 @@ export default function Header({ locale }: { locale: Locale }) {
     <header className="sticky top-0 z-50 border-b border-white/10 bg-background/95 backdrop-blur-md">
       <div className="container-site flex min-h-18 items-center justify-between gap-4">
         <Link href={home} onClick={closeMenu} aria-label="Wendell Bonucci — home" className="flex items-center gap-3 font-bold">
-          <span aria-hidden="true" className="grid size-10 place-items-center rounded-lg border border-accent/40 bg-accent/10 text-accent tracking-tight">WB.</span>
+          <span aria-hidden="true" className="grid size-10 place-items-center rounded-lg border border-accent/40 bg-olive-deep text-accent tracking-tight">WB.</span>
           <span className="hidden sm:inline">Wendell Bonucci</span>
         </Link>
         <nav aria-label={pt ? "Navegação principal" : "Main navigation"} className="hidden items-center gap-6 lg:flex">

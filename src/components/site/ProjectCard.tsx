@@ -4,7 +4,7 @@ import { basePath, type Locale } from "@/data/profile";
 import type { Project } from "@/data/projects";
 
 export function ProjectVisual({ project, large = false }: { project: Project; large?: boolean }) {
-  return <div className={"relative overflow-hidden bg-[#14232e] " + (large ? "aspect-[16/9] rounded-xl" : "aspect-[16/9]")}>
+  return <div className={"relative overflow-hidden bg-olive-deep " + (large ? "aspect-[16/9] rounded-xl" : "aspect-[16/9]")}>
     {project.image ? <Image src={project.image} alt={project.name} fill sizes={large ? "(max-width: 768px) 100vw, 960px" : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 380px"} className="object-cover object-top" /> :
       <div className="hero-grid flex h-full flex-col justify-center gap-4 p-6 text-white sm:p-9">
         <div className="w-fit rounded-md border border-accent/40 px-3 py-1 text-xs font-bold text-accent">WEB + AI</div>
