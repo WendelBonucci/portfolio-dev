@@ -5,13 +5,269 @@ export type Project = {
   image?: string; demo?: string; source?: string; status?: Text; featured?: boolean;
 };
 export const projects: Project[] = [
-  { slug: "moura-urbanismo", name: "Moura Urbanismo", category: { pt: "Plataforma imobiliária · projeto pessoal", en: "Real estate platform · personal project" }, summary: { pt: "Conceito de plataforma imobiliária com catálogo de empreendimentos e atendimento assistido por IA.", en: "A real estate platform concept with a development catalog and AI-assisted support." }, detail: { pt: "Projeto independente de modernização da experiência digital do setor imobiliário. A proposta é centralizar informações sobre empreendimentos e facilitar o atendimento inicial. A integração de banco de dados e o painel administrativo permanecem como etapas futuras.", en: "An independent concept for modernizing the real estate digital experience. It aims to centralize development information and simplify initial support. Database integration and an admin dashboard remain future work." }, features: { pt: ["Catálogo de empreendimentos", "Atendimento com inteligência artificial", "Interface responsiva"], en: ["Property catalog", "AI-assisted support", "Responsive interface"] }, tech: ["Next.js", "TypeScript", "IA / AI"], demo: "https://moura-peach.vercel.app/", source: "https://github.com/WendelBonucci/moura", status: { pt: "Em desenvolvimento", en: "In development" }, featured: true },
-  { slug: "nextsolve", name: "NextSolve", category: { pt: "Site institucional", en: "Institutional website" }, summary: { pt: "Apresentação digital de uma empresa de tecnologia, com foco em serviços e identidade de marca.", en: "A digital presence for a technology company, focused on services and brand identity." }, detail: { pt: "O projeto organiza a apresentação da empresa e de seus serviços em uma experiência web responsiva.", en: "The project organizes the company's presentation and services into a responsive web experience." }, features: { pt: ["Apresentação de serviços", "Identidade visual", "Layout responsivo"], en: ["Service presentation", "Visual identity", "Responsive layout"] }, tech: ["Next.js", "TypeScript", "Tailwind CSS"], image: "/imagesProjects/nextsolve.png", demo: "https://www.nextsolve.com.br/", featured: true },
-  { slug: "cheiva-cakes", name: "Cheiva Cake’s", category: { pt: "E-commerce · confeitaria", en: "E-commerce · bakery" }, summary: { pt: "Experiência digital para apresentação de produtos de confeitaria.", en: "A digital experience for showcasing bakery products." }, detail: { pt: "Site desenvolvido para o segmento de confeitaria, com foco na apresentação dos produtos e em uma experiência de navegação clara.", en: "A website for the bakery segment, focused on product presentation and clear navigation." }, features: { pt: ["Vitrine de produtos", "Interface de e-commerce", "Experiência responsiva"], en: ["Product showcase", "E-commerce interface", "Responsive experience"] }, tech: ["Next.js", "TypeScript", "Tailwind CSS", "Firebase"], image: "/imagesProjects/cheivacakes.png", demo: "https://cheiva-cake-s.vercel.app/", source: "https://github.com/WendelBonucci/cheiva-cake-s", featured: true },
-  { slug: "medalhas-brasil", name: "Medalhas Brasil", category: { pt: "E-commerce institucional", en: "Institutional e-commerce" }, summary: { pt: "Vitrine digital de premiações, medalhas e produtos institucionais.", en: "A digital showcase for awards, medals and institutional products." }, detail: { pt: "Projeto web voltado à apresentação de produtos de premiação e ao fortalecimento da presença digital.", en: "A web project focused on presenting award products and strengthening digital presence." }, features: { pt: ["Catálogo de produtos", "Apresentação institucional"], en: ["Product catalog", "Institutional presentation"] }, tech: ["Next.js", "JavaScript", "Tailwind CSS"], image: "/imagesProjects/medal.png", demo: "https://www.medalhasbrasil.com/" },
-  { slug: "visiocorp", name: "Óticas Visiocorp", category: { pt: "Site institucional", en: "Institutional website" }, summary: { pt: "Site institucional para o segmento óptico.", en: "An institutional website for the optical sector." }, detail: { pt: "Projeto de apresentação digital da empresa e de sua atuação no setor óptico.", en: "A digital presentation of the company and its work in the optical sector." }, features: { pt: ["Apresentação institucional", "Interface responsiva"], en: ["Institutional presentation", "Responsive interface"] }, tech: ["Next.js", "JavaScript", "Tailwind CSS"], image: "/imagesProjects/visio.png", demo: "https://www.visiocorp.com.br/" },
-  { slug: "consultoria-lareska", name: "Consultoria Lareska", category: { pt: "Portfólio profissional", en: "Professional portfolio" }, summary: { pt: "Apresentação profissional e serviços de personal trainer.", en: "Professional presentation and personal training services." }, detail: { pt: "Portfólio digital destinado a apresentar a profissional e seus serviços de consultoria.", en: "A digital portfolio presenting the professional and her consulting services." }, features: { pt: ["Apresentação de serviços", "Marca pessoal"], en: ["Service presentation", "Personal branding"] }, tech: ["Next.js", "JavaScript", "CSS Modules"], image: "/imagesProjects/consProj.png", demo: "https://consultoria-ls.vercel.app/" },
-  { slug: "task-manager", name: "Task Manager", category: { pt: "Página de produto", en: "Product landing page" }, summary: { pt: "Página de apresentação de um sistema de gestão de tarefas.", en: "A presentation page for a task management system." }, detail: { pt: "Página voltada a comunicar a proposta de um produto de produtividade. O destaque é a apresentação do sistema, não a alegação de que todas as funcionalidades de gestão estão concluídas.", en: "A page designed to communicate a productivity product's concept, rather than claim that all management functionality is complete." }, features: { pt: ["Apresentação de produto", "Interface de divulgação"], en: ["Product presentation", "Marketing interface"] }, tech: ["Next.js", "TypeScript", "Tailwind CSS", "Firebase"], image: "/imagesProjects/taskmanager.png", demo: "https://taskmanager-page.vercel.app/" },
-  { slug: "checklist", name: "Checklist", category: { pt: "Projeto de estudos", en: "Learning project" }, summary: { pt: "Aplicação experimental de organização de tarefas e prática de React.", en: "An experimental task organization application for practicing React." }, detail: { pt: "Projeto de estudos para exercitar a construção de interfaces e a organização de tarefas.", en: "A learning project for practicing interface development and task organization." }, features: { pt: ["Interface de tarefas", "Prática de React"], en: ["Task interface", "React practice"] }, tech: ["React", "CSS Modules"], image: "/imagesProjects/checklist.png", demo: "https://checklist-ten-chi.vercel.app/" },
+  {
+    "slug": "axion-finance",
+    "name": "Axion Finance",
+    "category": {
+      "pt": "Finanças pessoais e produtividade",
+      "en": "Personal finance and productivity"
+    },
+    "summary": {
+      "pt": "Painel de finanças pessoais que reúne contas, cartões e tarefas em uma única rotina.",
+      "en": "A personal dashboard for bills, cards and tasks."
+    },
+    "detail": {
+      "pt": "Quanto vai sobrar no fim do mês? Para responder a essa pergunta, desenvolvi uma visão que relaciona lançamentos, vencimentos e saldos por conta. O Firestore armazena os registros, e os gráficos em Recharts ajudam a comparar receitas e despesas no período escolhido. O quadro Kanban organiza as tarefas que acompanham esses compromissos.",
+      "en": "I built Axion to answer a practical question: how much will be left at the end of the month? It connects transactions, due dates and account balances. Firestore stores the records, while Recharts helps users compare income and expenses over time. A Kanban board keeps related tasks in view."
+    },
+    "features": {
+      "pt": [
+        "Saldo diário por conta",
+        "Contas a pagar e a receber",
+        "Cartões e tarefas em Kanban"
+      ],
+      "en": [
+        "Daily balances by account",
+        "Bills and receivables",
+        "Cards and Kanban tasks"
+      ]
+    },
+    "tech": [
+      "Next.js",
+      "TypeScript",
+      "Firebase",
+      "Recharts",
+      "Zustand"
+    ],
+    "image": "/imagesProjects/axion.png",
+    "demo": "https://valtrenza.vercel.app/",
+    "source": "https://github.com/WendelBonucci/axion-finance",
+    "featured": true
+  },
+  {
+    "slug": "moura-urbanismo",
+    "name": "Moura Urbanismo",
+    "category": {
+      "pt": "Plataforma imobiliária · projeto pessoal",
+      "en": "Real estate platform · personal project"
+    },
+    "summary": {
+      "pt": "Catálogo imobiliário com busca por região e atendimento inicial pela assistente MIA.",
+      "en": "A property catalog with regional browsing and AI support from MIA."
+    },
+    "detail": {
+      "pt": "Criei uma proposta independente para a Moura Urbanismo que aproxima a pesquisa de empreendimentos do atendimento comercial. A navegação organiza as opções por região e leva o visitante aos detalhes de cada empreendimento. A MIA usa a integração com a Groq para responder a dúvidas frequentes antes do contato com a equipe.",
+      "en": "I designed an independent concept for Moura Urbanismo that connects property discovery with sales inquiries. Visitors browse developments by region and explore individual listings. MIA uses Groq to answer common questions before visitors contact the team."
+    },
+    "features": {
+      "pt": [
+        "Empreendimentos por região",
+        "Atendimento com a MIA",
+        "Formulários de contato e candidatura"
+      ],
+      "en": [
+        "Regional listings",
+        "MIA assistant",
+        "Contact and job application forms"
+      ]
+    },
+    "tech": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Groq"
+    ],
+    "image": "/imagesProjects/moura.png",
+    "demo": "https://moura-peach.vercel.app/",
+    "source": "https://github.com/WendelBonucci/moura",
+    "featured": true
+  },
+  {
+    "slug": "cheiva-cakes",
+    "name": "Cheiva Cake’s",
+    "category": {
+      "pt": "E-commerce · confeitaria",
+      "en": "E-commerce · bakery"
+    },
+    "summary": {
+      "pt": "Cardápio digital com busca por sabor, sacola persistente e encomendas pelo WhatsApp.",
+      "en": "A searchable bakery menu with a persistent shopping bag and WhatsApp ordering."
+    },
+    "detail": {
+      "pt": "Desenvolvi um fluxo de encomenda que permite escolher produtos sem criar conta. A busca com Fuse.js aceita pequenas variações de escrita. O navegador guarda favoritos e quantidades, e a sacola prepara uma mensagem com itens, subtotal e observações para a confeitaria confirmar o pedido.",
+      "en": "I built a guest ordering flow with Fuse.js search that tolerates spelling variations. The browser saves favorites and quantities. The bag prepares a WhatsApp message with items, subtotal and notes for the bakery to confirm."
+    },
+    "features": {
+      "pt": [
+        "Filtros por categoria",
+        "Favoritos e sacola local",
+        "Resumo de encomenda pelo WhatsApp"
+      ],
+      "en": [
+        "Category filters",
+        "Local favorites and bag",
+        "WhatsApp order summary"
+      ]
+    },
+    "tech": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Firestore",
+      "Fuse.js"
+    ],
+    "image": "/imagesProjects/cheivacake.png",
+    "demo": "https://cheiva-cake-s.vercel.app/",
+    "source": "https://github.com/WendelBonucci/cheiva-cake-s",
+    "featured": true
+  },
+  {
+    "slug": "consultoria-lareska",
+    "name": "Consultoria Lareska",
+    "category": {
+      "pt": "Portfólio profissional",
+      "en": "Professional portfolio"
+    },
+    "summary": {
+      "pt": "Site de consultoria esportiva que apresenta a personal trainer Lareska e orienta novos alunos até o contato.",
+      "en": "A coaching website introducing personal trainer Lareska and guiding prospective clients to an inquiry."
+    },
+    "detail": {
+      "pt": "Organizei a apresentação da profissional e dos serviços em uma sequência pensada para quem conhece a consultoria pelo celular. As imagens aparecem antes dos textos em telas pequenas, e o menu lateral facilita o acesso à página de contato. O formulário utiliza EmailJS para encaminhar as mensagens.",
+      "en": "I designed the coaching pages for prospective clients browsing on a phone. Images precede the copy on small screens, a side menu provides quick access to the contact page, and EmailJS routes inquiries from the form."
+    },
+    "features": {
+      "pt": [
+        "Perfil profissional",
+        "Menu lateral no celular",
+        "Contato por formulário"
+      ],
+      "en": [
+        "Trainer profile",
+        "Mobile side navigation",
+        "Inquiry form"
+      ]
+    },
+    "tech": [
+      "Next.js",
+      "React",
+      "JavaScript",
+      "CSS Modules",
+      "EmailJS"
+    ],
+    "image": "/imagesProjects/teamLare.png",
+    "demo": "https://consultoria-ls.vercel.app/",
+    "featured": false
+  },
+  {
+    "slug": "nextsolve",
+    "name": "NextSolve",
+    "category": {
+      "pt": "Site institucional",
+      "en": "Institutional website"
+    },
+    "summary": {
+      "pt": "Site institucional que apresenta a marca e os serviços digitais da NextSolve.",
+      "en": "A corporate website showcasing NextSolve’s brand and digital services."
+    },
+    "detail": {
+      "pt": "Estruturei a página para que o visitante possa identificar os serviços da NextSolve e iniciar uma conversa sobre seu projeto. Componentes em React mantêm a apresentação consistente entre seções, enquanto o layout responsivo adapta a leitura a diferentes telas.",
+      "en": "I organized the site around service discovery and project inquiries. Reusable React components keep sections consistent, while responsive layouts adapt the content to different screens."
+    },
+    "features": {
+      "pt": [
+        "Apresentação dos serviços",
+        "Identidade visual da marca",
+        "Contato comercial"
+      ],
+      "en": [
+        "Service overview",
+        "Brand identity",
+        "Business inquiries"
+      ]
+    },
+    "tech": [
+      "Next.js",
+      "React",
+      "Framer Motion",
+      "EmailJS"
+    ],
+    "image": "/imagesProjects/nextsolve.png",
+    "demo": "https://www.nextsolve.com.br/",
+    "featured": false
+  },
+  {
+    "slug": "task-manager",
+    "name": "Task Manager",
+    "category": {
+      "pt": "Página de produto",
+      "en": "Product landing page"
+    },
+    "summary": {
+      "pt": "Página de apresentação de uma ferramenta de produtividade para equipes.",
+      "en": "A landing page introducing a team productivity tool."
+    },
+    "detail": {
+      "pt": "Organizei a apresentação do Task Manager em torno de uma pergunta: como a ferramenta ajuda a acompanhar o trabalho da equipe? A página combina exemplos da interface com textos curtos sobre o produto. Usei TypeScript para estruturar os componentes e Tailwind CSS para ajustar a hierarquia visual entre desktop e celular.",
+      "en": "I structured the Task Manager landing page around how teams can track their work. Interface previews sit alongside concise product explanations. TypeScript defines the components and Tailwind CSS adapts the visual hierarchy across desktop and mobile."
+    },
+    "features": {
+      "pt": [
+        "Demonstração da interface",
+        "Apresentação de recursos",
+        "Layout adaptável"
+      ],
+      "en": [
+        "Interface previews",
+        "Feature overview",
+        "Responsive layout"
+      ]
+    },
+    "tech": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "image": "/imagesProjects/taskmanager.png",
+    "demo": "https://taskmanager-page.vercel.app/",
+    "featured": false
+  },
+  {
+    "slug": "checklist",
+    "name": "Checklist",
+    "category": {
+      "pt": "Cadastro de pessoas",
+      "en": "Contact management"
+    },
+    "summary": {
+      "pt": "Aplicação em React para cadastrar, listar e remover pessoas durante a sessão.",
+      "en": "A React app for adding, listing and removing people during a session."
+    },
+    "detail": {
+      "pt": "Usei este projeto para explorar formulários controlados em React. O componente verifica o preenchimento de nome, idade e e-mail antes de incluir uma pessoa na lista. O estado local atualiza a interface a cada inclusão ou remoção, e os estilos ficam isolados com CSS Modules.",
+      "en": "I used this project to explore controlled React forms. The component checks that name, age and email are filled in before adding a person. Local state updates the list after each addition or removal, and CSS Modules scope the styles."
+    },
+    "features": {
+      "pt": [
+        "Formulário controlado",
+        "Verificação de campos obrigatórios",
+        "Lista em memória"
+      ],
+      "en": [
+        "Controlled form",
+        "Required field checks",
+        "In-memory list"
+      ]
+    },
+    "tech": [
+      "Next.js",
+      "React",
+      "JavaScript",
+      "CSS Modules"
+    ],
+    "image": "/imagesProjects/checklist.png",
+    "demo": "https://checklist-ten-chi.vercel.app/",
+    "featured": false
+  }
 ];
 export const findProject = (slug: string) => projects.find((p) => p.slug === slug);
