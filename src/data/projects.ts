@@ -40,7 +40,7 @@ export const projects: Project[] = [
       "Zustand"
     ],
     "image": "/imagesProjects/axion.png",
-    "demo": "https://valtrenza.vercel.app/",
+    "demo": "https://www.axionfinance.ia.br/",
     "source": "https://github.com/WendelBonucci/axion-finance",
     "featured": true
   },
