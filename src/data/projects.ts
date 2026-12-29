@@ -39,8 +39,8 @@ export const projects: Project[] = [
       "Recharts",
       "Zustand"
     ],
-    "image": "/imagesProjects/axion.png",
-    "demo": "https://www.axionfinance.ia.br/",
+    "image": "/imagesProjects/axionpage.png",
+    "demo": "https://axionfinance-page.vercel.app/",
     "source": "https://github.com/WendelBonucci/axion-finance",
     "featured": true
   },
@@ -265,8 +265,47 @@ export const projects: Project[] = [
       "JavaScript",
       "CSS Modules"
     ],
-    "image": "/imagesProjects/checklist.png",
+    "image": "/imagesProjects/checklistatual.png",
     "demo": "https://checklist-ten-chi.vercel.app/",
+    "featured": false
+  },
+  {
+    "slug": "syntherra-code",
+    "name": "Syntherra Code",
+    "category": {
+      "pt": "Plataforma educacional",
+      "en": "Educational platform"
+    },
+    "summary": {
+      "pt": "Biblioteca gratuita de trilhas de estudo em Front-End, Back-End e Design Gráfico, com guias e listas interativas.",
+      "en": "A free library of Front-End, Back-End and Graphic Design learning paths, with guides and interactive checklists."
+    },
+    "detail": {
+      "pt": "O Syntherra Code nasceu como uma comunidade de estudantes criada durante a faculdade. A versão 2.0 preserva seus materiais de estudo em uma interface responsiva e acessível. As trilhas oferecem guias para download e listas de atividades com progresso salvo localmente, sem cadastro ou banco de dados.",
+      "en": "Syntherra Code began as a student community founded during college. Version 2.0 preserves its learning materials in a responsive, accessible interface. Learning paths provide downloadable guides and activity checklists whose progress is saved locally, without sign-up or a database."
+    },
+    "features": {
+      "pt": [
+        "Trilhas de Front-End, Back-End e Design Gráfico",
+        "Guias para download e listas de estudos interativas",
+        "Progresso salvo localmente no navegador"
+      ],
+      "en": [
+        "Front-End, Back-End and Graphic Design learning paths",
+        "Downloadable guides and interactive study checklists",
+        "Progress saved locally in the browser"
+      ]
+    },
+    "tech": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "GSAP",
+      "Lucide"
+    ],
+    "image": "/imagesProjects/syntherra.png",
+    "demo": "https://site-syntherra-code-page.vercel.app/",
+    "source": "https://github.com/WendelBonucci/Site-SyntherraCode-Page",
     "featured": false
   }
 ];
